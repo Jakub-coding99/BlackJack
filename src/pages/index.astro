@@ -1,0 +1,80 @@
+---
+
+import Layout from '../layouts/Layout.astro';
+import "../assets/style.css"
+
+---
+
+<Layout>
+  <div class="table">
+   
+      <div class="row bg-none">
+        <div class="bets">
+          <div id="bet-amount"></div>
+          <p id="total-value">$0</p>
+        </div>
+   
+
+    </div>
+    
+  
+    <div class="row m-5" >
+      
+      <div class="col-2">
+          <div class="row" >
+            <div id="button-bet-wrapper" class="row d-flex flex-column" >
+              <div>
+                <button id="btn-1">1</button>
+                <button id="btn-10">10</button>
+                <button id="btn-100">100</button>
+                  <button id="btn-500">500</button>
+              </div>
+              
+              <div>
+                <p id="totalBet"></p>
+              </div>
+            </div>
+        </div>
+      </div>
+
+      <div class="player col-5">
+        <div class="playerScore">
+            <p class="score-player"></p>
+        </div>
+
+        <div class="playerCards">
+          <!-- karty hráče -->
+        </div>
+
+        <button class="deal-btn">deal</button>
+        <button class="hit-btn">hit</button>
+      
+      </div>
+
+      <div class="dealer col-5">
+        <div class="dealerScore">
+          <p class="score-dealer"></p>
+        </div>
+
+        <div class="dealerCards">
+          <!-- karty dealera -->
+        </div>
+
+        <button class="stand-btn">stand</button>
+      </div>
+     </div>
+    
+
+
+
+<div class= "gameStatusModal">
+  <button class="outOfCredit">New Game</button>
+    <p class="gameStatus"></p>
+    
+    </div>
+  </div>
+  
+<script src="../components/blackjack.ts"></script>
+</Layout>
+
+
